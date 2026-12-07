@@ -21,7 +21,7 @@ Sou estudante da FATEC Ourinhos (2024–2027), com experiência em suporte técn
 | Honpage | Projeto de graduação em desenvolvimento: diário de leitura, biblioteca, acompanhamento de progresso e comunidade. | React, TypeScript, Tailwind CSS |
 | Agrobov | Protótipo de plataforma de leilões de gado, com fluxos de lances, pagamento simulado e entrega. | React, TypeScript, Supabase |
 
-| Lapidar | Site institucional responsivo voltado ao desenvolvimento da comunicação, com identidade visual minimalista e microinterações. Projeto individual com auxílio do Lovable. | Frontend, UI/UX, design responsivo |
+| [Lapidar](https://karinadagrella.lovable.app) | Site institucional responsivo voltado ao desenvolvimento da comunicação, com identidade visual minimalista e microinterações. Projeto individual com auxílio do Lovable. | React, TypeScript, Tailwind CSS |
 
 Honpage e Agrobov são projetos em desenvolvimento com prototipação assistida pelo Lovable. Seus códigos permanecem privados enquanto passam por revisão técnica.
 
